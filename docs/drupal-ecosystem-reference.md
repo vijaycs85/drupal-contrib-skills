@@ -25,7 +25,7 @@ Every Drupal module, theme, or recipe must provide these standard files:
 
 | File | Purpose & Requirements |
 | :--- | :--- |
-| `<machine_name>.info.yml` | Project metadata, `name`, `type`, `description`, `core_version_requirement: ^10.3 \|\| ^11`. |
+| `<machine_name>.info.yml` | Project metadata, `name`, `type`, `description`, `core_version_requirement: ^11.4 \|\| ^12`. |
 | `composer.json` | `type: "drupal-module"` (or `drupal-theme`, `drupal-recipe`), `license: "GPL-2.0-or-later"`. |
 | `LICENSE.txt` | Must be strictly GPL-2.0-or-later. Drupal.org does not accept GPL-3.0-only or proprietary licenses for PHP code. |
 | `README.md` | Standard 7-section Drupal format (Introduction, Requirements, Recommended modules, Installation, Configuration, Troubleshooting, Maintainers). |
@@ -83,7 +83,7 @@ When a project is abandoned:
 1. **Contribute First**: Open MRs, review existing issues, demonstrate commitment.
 2. **Open Local Issue**: Post a `Support request` in the project queue titled `Offering to maintain [Project Name]`.
 3. **Mandatory 14-Day Waiting Period**: Wait at least 14 days for the current maintainer to reply or grant access.
-4. **Escalate to Project Ownership Queue**: If no response after 14 days, move or link the issue to the **Drupal.org Project Ownership queue** (`drupal.org/project/issues/project_ownership`).
+4. **Escalate to Project Ownership Queue**: If no response after 14 days, create a new issue in the **Drupal.org project maintainership queue** (`drupal.org/project/projectownership`) that links to the first one. Moderators give the maintainers 14 more days.
 5. Drupal site moderators assess the maintainer's inactivity and the claimant's contributions, then transfer ownership or assign co-maintainer roles.
 
 ---
@@ -94,7 +94,7 @@ When a project is abandoned:
 - **Tags**: Semantic versioning tags (`1.0.0`, `1.0.1`, `1.1.0-alpha1`). Do not use leading `v`.
 - **Release Nodes**: Created via `drupal.org/node/add/project-release/<project_nid>`.
 - **Release Notes**: Summary of changes, issue numbers, and credited usernames.
-- **Security Releases**: Managed privately with the Drupal Security Team. Code developed on private security branches and released in coordination with a Wednesday DSA announcement.
+- **Security Releases**: Managed privately with the Drupal Security Team. Code is developed in the private fork of a confidential issue and released in coordination with a Wednesday security advisory.
 
 ---
 

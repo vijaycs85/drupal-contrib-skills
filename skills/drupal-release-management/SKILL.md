@@ -99,13 +99,13 @@ If a security vulnerability is identified in a covered project:
 
 1. **Private Handling**:
    - Never discuss the vulnerability in public issue queues or open merge requests.
-   - The Drupal Security Team opens a private security issue at `https://security.drupal.org`.
+   - Security issues are confidential issues on `git.drupalcode.org`, which [replaced security.drupal.org](https://www.drupal.org/drupal-security-team/security-team-procedures/security-issues-on-gitdrupalcodeorg).
 2. **Private Development**:
-   - Maintainers and security team members develop and review the patch on private GitLab security forks.
+   - Maintainers and security team members develop and review the patch in the private fork created for that issue.
 3. **Coordinated Release Windows**:
-   - Contrib security releases are published on **Wednesdays between 12:00 and 17:00 UTC**.
-   - Maintainers coordinate with the Security Team to determine the target Wednesday date.
+   - Contrib security advisories are published on **Wednesdays between 16:00 and 22:00 UTC** ([release timing](https://www.drupal.org/drupal-security-team/security-release-numbers-and-release-timing)).
+   - Maintainers agree the date with the Security Team, then commit the fix and create the release on the **Tuesday before, after 17:00 UTC** ([what is expected](https://www.drupal.org/drupal-security-team/contacted-by-the-security-team-now-what)).
 4. **Release Execution**:
-   - The Security Team grants permission to push the fix to the public repository.
-   - Maintainer pushes the tag (e.g., `1.0.2` or `2.0.1`) and creates the release node, checking the **"Security release"** checkbox.
-   - The Drupal Security Team publishes the official Security Advisory (DSA-YYYY-NNN) simultaneously.
+   - Push the fix to the public repository only at the agreed time.
+   - Maintainer pushes the tag (e.g., `1.0.2` or `2.0.1`) and creates the release node, with **Release type** set to **Security update**.
+   - The Drupal Security Team then publishes the release and the security advisory.

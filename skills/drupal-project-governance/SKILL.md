@@ -40,7 +40,7 @@ Navigate to `https://www.drupal.org/project/issues/<project>` and create an issu
 **Issue Description Template**:
 ```markdown
 ### Motivation
-I am actively using [Project Name] and would like to help maintain it, review open issues, and ensure compatibility with modern Drupal versions (Drupal 10.4 and 11).
+I am actively using [Project Name] and would like to help maintain it, review open issues, and ensure compatibility with modern Drupal versions (Drupal 11 and 12).
 
 ### Past Contributions
 - [MR !12: Add Drupal 11 compatibility](link)
@@ -55,9 +55,11 @@ I am requesting co-maintainer or maintainer permissions to help keep this projec
 
 #### 4. Escalate to the Project Ownership Queue
 If 14 days pass with **no response** from any maintainer:
-1. Edit your original issue and change the **Project** field to **Project Ownership** (`drupal.org/project/issues/project_ownership`).
-2. Add a follow-up comment noting that 14 days have elapsed without a response from the maintainers, and request moderator review.
-3. Drupal.org site administrators will verify maintainer inactivity, inspect your qualifications, and assign maintainer permissions.
+1. Create a new issue with the same title in the [Drupal.org project maintainership](https://www.drupal.org/project/projectownership) queue. Link the project page and your original issue.
+2. Moderators normally contact the maintainers, who have another 14 days to reply.
+3. After those 14 days, comment on your issue to confirm that you are still interested. Without that comment, nothing changes.
+
+See [Requests to be project owner or maintainer](https://project.pages.drupalcode.org/projectownership/project-owner-maintainer/owner-maintainer-requests/).
 
 ---
 

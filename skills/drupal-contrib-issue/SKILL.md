@@ -17,7 +17,7 @@ Drupal Contrib is actively transitioning from Drupal.org's custom issue queue to
 Visit or check `https://git.drupalcode.org/project/<module>/-/issues`:
 - If issues are open and tracked on GitLab:
   - Issues are referenced as `git.drupalcode.org/project/<module>/-/issues/<issue_id>`.
-  - Development branches and MRs are managed directly within the GitLab project or user forks.
+  - Development branches and MRs are managed in a shared issue fork, one per issue, created from the issue (for example with a `/do:fork` comment).
   - Reviews happen as GitLab MR comments and inline threaded discussions.
   - Merge commits use `Closes #<issue_id>` syntax to automatically resolve issues upon merge.
 
@@ -48,10 +48,11 @@ git fetch <module>-<nid>
 git checkout -b <branch_name> <module>-<nid>/<branch_name>
 ```
 
-### Native GitLab Fork Mode
+### Native GitLab Issues
+Drupal.org uses the same shared issue forks here, not personal forks. Create the fork with a `/do:fork` comment and get push access with `/do:access`, then add it as a remote:
 ```bash
-# Fork project on git.drupalcode.org and add remote
-git remote add fork git@git.drupalcode.org:<username>/<module>.git
+git remote add <module>-<issue_id> git@git.drupal.org:issue/<module>-<issue_id>.git
+git fetch <module>-<issue_id>
 git checkout -b <issue_id>-<short-description>
 ```
 
