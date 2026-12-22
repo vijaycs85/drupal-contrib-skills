@@ -56,7 +56,7 @@ Before manually rerolling, check if an updated patch or active GitLab Merge Requ
    - Direct commit patch URL format:
      `https://git.drupalcode.org/project/<project>/-/commit/<commit_sha>.patch`
 3. If an updated MR diff or latest comment patch works:
-   - Update the patch URL in `composer.json`.
+   - Download it into the project (e.g. `patches/contrib/`) and point `composer.json` at the local file, as in section 5. Do not use the MR URL itself: its content changes with every push to the MR. See [Downloading a patch file](https://www.drupal.org/docs/develop/git/using-gitlab-to-contribute-to-drupal/downloading-a-patch-file).
    - Test with `ddev composer install`.
 
 ---

@@ -47,7 +47,7 @@ name: 'My Module'
 type: module
 description: 'Provides functionality for...'
 package: 'Custom'
-core_version_requirement: '^10.3 || ^11'
+core_version_requirement: '^11.4 || ^12'
 # configure: my_module.settings
 # dependencies:
 #   - drupal:node
@@ -62,7 +62,7 @@ core_version_requirement: '^10.3 || ^11'
     "license": "GPL-2.0-or-later",
     "minimum-stability": "dev",
     "require": {
-        "drupal/core": "^10.3 || ^11"
+        "drupal/core": "^11.4 || ^12"
     }
 }
 ```
@@ -75,37 +75,35 @@ Must contain the complete GNU General Public License version 2 or later (GPL-2.0
 ```markdown
 # My Module
 
-## CONTENTS OF THIS FILE
-- Introduction
+A concise explanation of the module's purpose and functionality.
+
+## Table of contents
 - Requirements
 - Recommended modules
 - Installation
 - Configuration
-- Troubleshooting
+- Troubleshooting & FAQ
 - Maintainers
 
-## INTRODUCTION
-A concise explanation of the module's purpose and functionality.
+## Requirements
+- Drupal 11.4+ or Drupal 12
+- PHP 8.3+
 
-## REQUIREMENTS
-- Drupal 10.3+ or Drupal 11+
-- PHP 8.2+
-
-## RECOMMENDED MODULES
+## Recommended modules
 Optional complementary modules.
 
-## INSTALLATION
+## Installation
 Install as you would normally install a contributed Drupal module:
 `composer require drupal/my_module`
 
-## CONFIGURATION
+## Configuration
 1. Navigate to Administration > Configuration > ...
 2. Configure settings as desired.
 
-## TROUBLESHOOTING
+## Troubleshooting & FAQ
 Known issues and common resolution steps.
 
-## MAINTAINERS
+## Maintainers
 - Your Name (username) - https://www.drupal.org/u/username
 ```
 
@@ -187,7 +185,7 @@ When launching a theme:
     - '*.zip'
     - 'node_modules/**'
   info:
-    core_version_requirement: '^10.3 || ^11'
+    core_version_requirement: '^11.4 || ^12'
   ```
 
 ---

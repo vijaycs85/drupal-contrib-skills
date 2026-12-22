@@ -100,7 +100,7 @@ Recipes distributed via Packagist or Drupal.org must declare `"type": "drupal-re
     "description": "Sets up article content type, editorial workflow, and reviewer roles.",
     "license": "GPL-2.0-or-later",
     "require": {
-        "drupal/core": "^10.3 || ^11"
+        "drupal/core": "^11.4 || ^12"
     }
 }
 ```
